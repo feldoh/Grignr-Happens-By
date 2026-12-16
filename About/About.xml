@@ -6,7 +6,9 @@
         <li>1.4</li>
         <li>1.5</li>
         <li>1.6</li>
-    `n        <li>1.7</li>`n    </supportedVersions>
+    
+        <li>1.7</li>
+    </supportedVersions>
     <packageId>Taggerung.GrignrHappensBy</packageId>
     <description>Replaces the Stranger in Black event with Grignr from the Mr Samuel Streamer extended universe. After the events of the RPG Adventure series, Grignr's adventures now continue across trillions of timelines and multitudinous multiverses.</description>
     <url>https://steamcommunity.com/sharedfiles/itemedittext/?id=2932093508</url>
@@ -27,3 +29,4 @@
         <li>VanillaExpanded.VWE</li>
     </loadAfter>
 </ModMetaData>
+
